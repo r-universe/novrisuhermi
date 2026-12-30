@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
 	branch = HEAD
+[submodule "dsarima"]
+	path = dsarima
+	url = https://github.com/novrisuhermi/dsarima
 [submodule "lunarcast"]
 	path = lunarcast
 	url = https://github.com/novrisuhermi/lunarcast
